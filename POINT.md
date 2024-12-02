@@ -26,7 +26,7 @@ For example:
 
 If the position number is past the end of the file, the read/write position
 will move to the file end. This can be used to move to the end of a file - and
-by using |RANDOM add extra things to it.
+by using `|RANDOM` add extra things to it.
 
 For example: 
 ```
