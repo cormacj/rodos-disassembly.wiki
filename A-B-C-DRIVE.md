@@ -1,4 +1,4 @@
-**NAME:**
+## NAME:
 
 `|DRIVE` - select current default drive
 
@@ -8,7 +8,7 @@
 
 `|C` - select drive C
 
-**SYNOPSIS:**
+## SYNOPSIS:
 
 `|DRIVE,"drive_letter"`
 
@@ -20,7 +20,7 @@
 
 `|C`
 
-DESCRIPTION
+## DESCRIPTION
 
 With a drive letter (in quotes - both upper or lower case) sets the given
 drive as the default drive.
