@@ -1,4 +1,4 @@
-NAME:
+**NAME:**
 
 `|DRIVE` - select current default drive
 
@@ -8,7 +8,7 @@ NAME:
 
 `|C` - select drive C
 
-SYNOPSIS:
+**SYNOPSIS:**
 
 `|DRIVE,"drive_letter"`
 
