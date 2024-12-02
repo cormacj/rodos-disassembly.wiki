@@ -45,3 +45,5 @@ Changes Read/Only and SYStem status of files. The mode number is:
 * 3 - SYS and R/O
 
 See Also: [|DIR](DIR) 
+
+[[Category:RECS]]
