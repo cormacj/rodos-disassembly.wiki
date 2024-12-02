@@ -83,12 +83,13 @@ All RODOS and RECS commands are accessed by placing a bar '|' in front of the
 command, eg. |DIR
 
 Numbers 0-9 can be placed between the bar and the command (no spaces). This number is the ROM number (found using the !HELP command) to which you want the command to go.
+
 This allows you to send commands to ROMs which would normally be intercepted by ROMs with higher priorities.
 
 Example: You have a Utility ROM in socket 6 and RODOS in socket 5. The Utility ROM
-has a command |PRINT which you wish to use, but RODOS has also got a |PRINT command
+has a command `|PRINT` which you wish to use, but RODOS has also got a `|PRINT` command
 and has a higher priority (lower socket No.) and therefore the RODOS !PRINT will
-always be chosen. If the command |6PRINT is given, then the Utility ROMs |PRINT will
+always be chosen. If the command `|6PRINT` is given, then the Utility ROMs `|PRINT` will
 be selected (it is ROM number 6). 
 
 Further modifications of ROM priorities are
