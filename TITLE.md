@@ -3,7 +3,7 @@
 
 ## SYNOPSIS
 
-`|TITLE,“name"`
+`|TITLE,"name"`
 
 `|TITLE`
 
