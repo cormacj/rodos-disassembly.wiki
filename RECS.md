@@ -78,8 +78,9 @@ WILDCARD
 (unless otherwise specified). All filenames may include
 wildcards unless the entry is being created on the disc.
 
-Also: Holding SHIFT and pressing CAPS LOCK will do a SHIFT LOCK.
-Holding SHIFT and CONTROL will pause any screen output.
+Also: 
+* Holding SHIFT and pressing CAPS LOCK will do a SHIFT LOCK.
+* Holding SHIFT and CONTROL will pause any screen output.
 
 If a disc with a program called DISC is present in drive "A" or “B". RECS will
 automatically run it at switch on or reset (unless SPACE is pressed during the
