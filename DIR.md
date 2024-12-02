@@ -29,4 +29,4 @@ directory and not a file name.
 Eg. `|DIR,"/games/adventures/"` lists files in the sub-directory 'adventures',
 which is found in the sub-directory 'games'
 
-See Also: [|CD](CD),[|CAT](CAT), [|DRIVE](A-B-C-DRIVE)
+See Also: [|CD](CD), [|CAT](CAT), [|DRIVE](A-B-C-DRIVE)
