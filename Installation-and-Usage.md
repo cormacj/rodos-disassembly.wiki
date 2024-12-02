@@ -15,8 +15,10 @@ settings which are normally preserved through a reset.
 3. Holding down the SPACE bar will stop auto-boot.
 (Typing anything will also stop auto-boot on V2.15 and above )
 
-Using RODOS and RECS
+## Using RODOS and RECS
+
 RODOS and RECS bar commands:
+```
 A
 ACCESS
 BPUT
@@ -76,19 +78,22 @@ MD
 POKE
 REN
 SPOOL
+```
 All RODOS and RECS commands are accessed by placing a bar '|' in front of the
-command,
-eg. |DIR
-Numbers 0-9 can be placed between the bar and the command (no spaces). This number is
-the ROM number (found using the !HELP command) to which you want the command to go.
-This allows you to send commands to ROMs which would normally be intercepted by ROMs
-with higher priorities.
+command, eg. |DIR
+
+Numbers 0-9 can be placed between the bar and the command (no spaces). This number is the ROM number (found using the !HELP command) to which you want the command to go.
+This allows you to send commands to ROMs which would normally be intercepted by ROMs with higher priorities.
+
 Example: You have a Utility ROM in socket 6 and RODOS in socket 5. The Utility ROM
 has a command |PRINT which you wish to use, but RODOS has also got a |PRINT command
 and has a higher priority (lower socket No.) and therefore the RODOS !PRINT will
 always be chosen. If the command |6PRINT is given, then the Utility ROMs |PRINT will
-be selected (it is ROM number 6). Further modifications of ROM priorities are
+be selected (it is ROM number 6). 
+
+Further modifications of ROM priorities are
 possible with RECS by using alias.
-Example : |ALIAS,"HELP","5HELP"
-This sets |HELP to do |HELP on ROM 5, regardless of any other ROM priorities.
-See Also: |ALIAS
+
+Example : `|ALIAS,"HELP","5HELP"`
+This sets `|HELP` to do `|HELP` on ROM 5, regardless of any other ROM priorities.
+See Also: `|ALIAS`
