@@ -25,14 +25,14 @@ A special directory name `'..'` means the 'parent' directory
 Eg. `|CD,".."` will set the current directory to the one above.
 (you cannot go above / (root)).
 
-`|CD,"../stuff"` translates to: 'move up 1 to parent, then go into stuff'
+|CD,"../stuff"` translates to: 'move up 1 to parent, then go into stuff'
 
 All references to files will assume the file is in the current directory
 unless a directory path is specified in the filename.
 
 If no directory_name is given, RODOS will change to a default directory which
 is the directory and drive last changed to with
-|DRIVE or |A, |B or |C
+`|DRIVE` or `|A`, `|B` or `|C`
 
 Example:
 
