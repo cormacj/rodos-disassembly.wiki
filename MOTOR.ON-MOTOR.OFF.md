@@ -1,6 +1,7 @@
 ## NAME
 
 `MOTOR.ON` - Turn tape motor on.
+
 `MOTOR.OFF` - Turn tape motor off.
 
 ## SYNOPSIS 
