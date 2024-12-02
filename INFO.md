@@ -12,13 +12,13 @@ INFO - File information.
 
 Where:
 
-t% = type
+> t% = type
 
-S% = start
+> S% = start
 
-L% = length
+> L% = length
 
-x% = execute address
+> x% = execute address
 
 ## DESCRIPTION
 
