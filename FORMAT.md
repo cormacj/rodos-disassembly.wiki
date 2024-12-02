@@ -5,8 +5,11 @@
 ## SYNOPSIS
 
 `|FORMAT,type`
+
 `|FORMAT,type,drive_number`
+
 `|FORMAT,type,drive_number,tracks`
+
 `|FORMAT,type,drive_number,tracks,sides`
 
 ## DESCRIPTION
@@ -58,7 +61,7 @@ Please note that with RODOS, a disc can be formatted to any number of tracks
 also that most disc drives actually allow up to 2 or 3 more tracks than they
 specify, ie 42 tracks on a 40 track disc, or 82 tracks on an 80 track disc.
 
-|FORMAT,2,0 formats 40 tracks (0-39), on one side (sectors #81 to #8A) [200k]
+`|FORMAT,2,0` formats 40 tracks (0-39), on one side (sectors #81 to #8A) [200k]
 
-|FORMAT,2,1,82,2 formats 82 tracks (0-79), on two sides (sectors from #81 to
+`|FORMAT,2,1,82,2` formats 82 tracks (0-79), on two sides (sectors from #81 to
 #8a on side one, and #8F to #94 on side two) [820k]
