@@ -5,8 +5,11 @@ PRBUFF - Sets up a printer buffer.
 ## SYNOPSIS
 
 `|PRBUFF`
+
 `|PRBUFF,bank`
+
 `|PRBUFF,start,end`
+
 `|PRBUFF,start,end,bank`
 
 ## DESCRIPTION
