@@ -21,7 +21,7 @@ NOTE: `|ZAP` restarts the current language.
 
 `|ZAP` with "startup" will cause "startup" to be typed at reset. For example:
 
-`ZAP,3,"RUN"+CHR$(34)+"PROG"+CHR$(13)` will disable Rom 3 and run a program
+`|ZAP,3,"RUN"+CHR$(34)+"PROG"+CHR$(13)` will disable Rom 3 and run a program
 called PROG.
 
 See Also: [|RODOS.OFF](RODOS.OFF), [|ROMS](ROMS), [|HELP](HELP)
