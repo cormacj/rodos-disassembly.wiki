@@ -35,7 +35,7 @@ are taken to be addresses within the given bank.
 
 Note: Addresses greater than #3FFF (16383) overlap into the next bank.
 
-I.e. |PRBUFF,0.65535,1 will set up a 64k printer buffer on the 6128.
+I.e. `|PRBUFF,0.65535,1` will set up a 64k printer buffer on the 6128.
 For example:
 ```
 10 MEMORY 33000
