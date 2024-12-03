@@ -15,9 +15,7 @@
 PEEK peeks the contents of the memory location given by 'address' and 'bank',
 and places it in the 'integer variable'.
 
-POKE pokes the value of 'integer' into the memory location given by 'address'
-and 'bank'. The address in both commands is the address within the bank (0000
-- 3FFF).
+POKE pokes the value of 'integer' into the memory location given by 'address' and 'bank'. The address in both commands is the address within the bank (0000- 3FFF).
 
 This is useful only for the 6128 or for 464/664 with extra memory.
 
